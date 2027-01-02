@@ -1,7 +1,7 @@
 // Mode hors ligne : ne s'active qu'en HTTPS (GitHub Pages) ou sur localhost.
 // Fichiers du jeu : réseau d'abord, cache en secours. Photos : cache d'abord (ils ne changent pas).
 // Changer VERSION à chaque mise en ligne ; changer IMAGES seulement si un photo est remplacé.
-const VERSION = "elysee2027-v4";
+const VERSION = "elysee2027-v5";
 const IMAGES = "elysee2027-images-v1";
 self.window = self;
 importScripts("photos.js");
